@@ -1,0 +1,23 @@
+2026-06-18 10:56:45,051 - INFO - Smart Attendance Monitoring System started.
+2026-06-18 10:56:58,477 - WARNING - No trained face model found. Training required.
+2026-06-18 11:00:00,728 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-18 11:00:00,730 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-18 11:00:00,731 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-18 11:04:04,774 - INFO - Smart Attendance Monitoring System started.
+2026-06-18 11:04:23,997 - WARNING - No trained face model found. Training required.
+2026-06-18 11:05:31,250 - INFO - LBPH Face Recognition model loaded successfully.
+2026-06-18 11:05:40,194 - INFO - Email notifications are disabled in settings.
+2026-06-18 11:05:40,274 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\MOHAMEDASIF\\AppData\\Local\\Programs\\Python\\Python39\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-06-18 11:05:40,274 - INFO - Using writeable comtypes cache directory: 'C:\Users\MOHAMEDASIF\AppData\Local\Programs\Python\Python39\lib\site-packages\comtypes\gen'
+2026-06-18 11:51:39,000 - INFO - Smart Attendance Monitoring System started.
+2026-06-18 11:56:52,149 - INFO - Smart Attendance Monitoring System started.
+2026-06-18 11:57:23,227 - INFO - LBPH Face Recognition model loaded successfully.
+2026-06-18 11:57:32,618 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-18 11:57:32,620 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-18 11:57:32,620 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-18 11:57:36,717 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-18 11:57:36,717 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-18 11:57:36,717 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-18 11:59:50,311 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-18 11:59:50,311 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-18 11:59:50,312 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
